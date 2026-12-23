@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller output
+build/
+dist/
+*.exe
+
+# Project / model files (keep them out of the repository)
+*.bdp
+*.xlsx
+*.xlsm
+*.EDB
+*.edb
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
